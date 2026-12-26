@@ -1,6 +1,8 @@
+cat << 'EOF' > requirements.txt
 streamlit
 pandas
 numpy
-scikit-learn==1.6.1
+scikit-learn
 imbalanced-learn
 joblib
+EOF
